@@ -1,2 +1,2 @@
 hi this is file2
-this changed second line
+this second line
