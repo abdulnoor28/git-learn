@@ -1,1 +1,8 @@
+<<<<<<< HEAD
 hi i am abdul noor file1.txt
+=======
+hi i am abdul
+second line
+third line
+another line added
+>>>>>>> 130723ab1820e9618814b9d9a34e8daf0376eac3

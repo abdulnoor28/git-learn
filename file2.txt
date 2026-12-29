@@ -1,0 +1,6 @@
+hi this is file2
+
+this second line
+
+this changed third line
+
